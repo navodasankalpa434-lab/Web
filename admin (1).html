@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin | SHADOWXCHEATZZ</title><link rel="stylesheet" href="/style.css"></head><body>
+<div class="admin-shell"><section class="admin-panel"><h1>SHADOWXCHEATZZ ADMIN</h1>
+<div id="loginBox"><p class="muted">Admin secure login</p><input id="adminPassword" type="password" placeholder="Admin password"><button class="primary" id="loginBtn">LOGIN</button></div>
+<div id="dashboard" class="hidden">
+<div class="topline"><h2>Dashboard</h2><button class="secondary small" id="logoutBtn">LOG OUT</button></div>
+<div class="stats" id="stats"></div>
+<div class="admin-grid">
+<section class="admin-card"><h3>Generate login access key</h3><input id="newCode" placeholder="Custom code (optional)"><input id="maxUses" type="number" min="1" value="1" placeholder="Maximum successful claims"><button class="primary" id="createCode">GENERATE ACCESS KEY</button><div id="codeList"></div></section>
+<section class="admin-card"><h3>Products</h3><input id="productName" placeholder="Product name"><button class="primary" id="addProduct">ADD PRODUCT</button><div id="productList"></div></section>
+<section class="admin-card"><h3>Add key stock</h3><select id="stockProduct"><option value="">Select product</option></select><textarea id="stockKeys" rows="6" placeholder="Paste/type one product key per line"></textarea><button class="primary" id="addStock">ADD KEY STOCK</button></section>
+<section class="admin-card"><h3>Website appearance</h3><input id="siteTitle" placeholder="Website title"><input id="siteSubtitle" placeholder="Subtitle"><button class="primary" id="saveSettings">SAVE TEXT</button><label>Upload profile picture / logo</label><input id="logoFile" type="file" accept="image/png,image/jpeg,image/webp"><button class="secondary" id="uploadLogo">UPLOAD LOGO</button></section>
+</div>
+<section class="admin-card"><h3>Customer and claim history</h3><p class="muted">Shows the name, phone number, delivered product and key.</p><div class="table-wrap"><table><thead><tr><th>Name</th><th>Mobile</th><th>Product</th><th>Delivered key</th><th>Date</th></tr></thead><tbody id="claimsTable"></tbody></table></div></section>
+<section class="admin-card"><h3>Customers / reset claim permission</h3><div class="table-wrap"><table><thead><tr><th>Name</th><th>Mobile</th><th>Claim status</th><th>Action</th></tr></thead><tbody id="customersTable"></tbody></table></div></section>
+</div><div id="adminMessage" class="message hidden"></div></section></div><script src="/admin.js"></script></body></html>

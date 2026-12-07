@@ -1,0 +1,16 @@
+{
+  "name": "shadowx-free-key-giveaway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SHADOWXCHEATZZ free-key giveaway website",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-pg-simple": "^10.0.0",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.13.1"
+  }
+}
